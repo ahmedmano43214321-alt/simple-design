@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تصميم بسيط</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- خطوط جوجل للعربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- أيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- قائمة التنقل -->
+    <header class="navbar">
+        <div class="container">
+            <!-- الشعار -->
+            <a href="#" class="logo">
+                <i class="fas fa-rocket"></i>
+            </a>
+
+            <!-- القائمة الرئيسية -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="#" class="nav-link"><i class="fas fa-info-circle"></i> عن الشركة</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link"><i class="fas fa-briefcase"></i> الخدمات <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">تصميم مواقع</a></li>
+                            <li><a href="#">تطبيقات موبايل</a></li>
+                            <li><a href="#">تسويق إلكتروني</a></li>
+                            <li><a href="#">استضافة مواقع</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="nav-link"><i class="fas fa-newspaper"></i> المدونة</a></li>
+                    <li><a href="#" class="nav-link contact-btn"><i class="fas fa-phone-alt"></i> اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+            <!-- زر القائمة للموبايل -->
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- محتوى تجريبي لإظهار كيفية عمل القائمة -->
+    <main class="content">
+        <div class="container">
+            <h1>مرحبا بك في موقعنا</h1>
+            
+            <div class="demo-section">
+                <h2><i class="fas fa-check-circle"></i> مميزات القائمة:</h2>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>متجاوبة</h3>
+                        <p>تعمل على جميع الأجهزة</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-eye"></i>
+                        <h3>واضحة</h3>
+                        <p>سهلة القراءة والفهم</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <h3>سريعة</h3>
+                        <p>تحميل سريع وسهل الاستخدام</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-palette"></i>
+                        <h3>جميلة</h3>
+                        <p>تصميم انيق</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- نافذة تواصل (اختيارية) -->
+    <div class="contact-modal" id="contactModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>اتصل بنا</h2>
+            <p>هذا نموذج تواصل تجريبي لإظهار إمكانية إضافة تفاعلية للقائمة.</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
